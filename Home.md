@@ -1,1 +1,1 @@
-Welcome to the daisydoc wiki!
+Welcome to the daisy doc wiki!
